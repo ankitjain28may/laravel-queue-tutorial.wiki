@@ -1,3 +1,4 @@
+Add mail credentials in .env file along with its respective keys as mentioned below.
 ```
 MAIL_DRIVER=smtp
 MAIL_HOST=smtp.sendgrid.net
