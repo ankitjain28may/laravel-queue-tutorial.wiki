@@ -1,3 +1,5 @@
+Let's create a Mail driver for our laravel application. Laravel supports both SMTP and PHP's "mail" function. By default, Laravel is set up for SMTP mail. Let's create SMTP Relay to get the SMTP configuration to easily integrate email service with our laravel application.
+
 Add mail credentials in .env file along with its respective keys as mentioned below.
 ```
 MAIL_DRIVER=smtp
